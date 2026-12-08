@@ -18,3 +18,5 @@ pre-push:
   commands:
     type-check:
       run: pnpm run type-check
+    test:
+      run: pnpm run test
