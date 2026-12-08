@@ -1,4 +1,4 @@
-import { clsx } from 'clsx';
+import { cx } from 'classix';
 import type {
   ComponentProps,
   FunctionComponent,
@@ -19,7 +19,7 @@ const TextArea: FunctionComponent<TextAreaProps> = ({
   forwardRef = null,
   ...props
 }) => {
-  const classes = clsx(styles.textarea, className);
+  const classes = cx(styles.textarea, className);
   return <textarea ref={forwardRef} className={classes} {...props} />;
 };
 
