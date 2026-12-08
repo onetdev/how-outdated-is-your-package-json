@@ -2,10 +2,6 @@
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
-  compiler: {
-    // Enables the styled-components SWC transform
-    styledComponents: true,
-  },
   images: {
     unoptimized: true,
   },
