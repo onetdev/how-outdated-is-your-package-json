@@ -1,5 +1,5 @@
-import { clsx } from 'clsx';
-import {
+import { cx } from 'classix';
+import type {
   ComponentProps,
   FunctionComponent,
   PropsWithChildren,
@@ -21,7 +21,7 @@ const Button: FunctionComponent<ButtonProps> = ({
   className = '',
   ...props
 }) => {
-  const classes = clsx(
+  const classes = cx(
     styles.button,
     styles[`button--${variant}`],
     styles[`button--${size}`],

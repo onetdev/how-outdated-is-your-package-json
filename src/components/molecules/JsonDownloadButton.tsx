@@ -1,5 +1,5 @@
 import { DownloadIcon } from 'lucide-react';
-import { FunctionComponent } from 'react';
+import type { FunctionComponent } from 'react';
 
 import Button from '@/components/atoms/Button';
 
@@ -8,7 +8,7 @@ const JsonDownloadButton: FunctionComponent<DownloadButtonProps> = ({
   data,
 }) => {
   const fileName = `package-stats-${new Date().toISOString()}.json`;
-  const download = function () {
+  const download = () => {
     const a = document.createElement('a');
     document.body.appendChild(a);
     a.style.display = 'none';

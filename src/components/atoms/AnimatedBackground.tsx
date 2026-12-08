@@ -1,19 +1,17 @@
 import {
-  FunctionComponent,
+  type FunctionComponent,
   useCallback,
   useEffect,
   useMemo,
   useRef,
   useState,
 } from 'react';
-import { createNoise2D, NoiseFunction2D } from 'simplex-noise';
-
-import styles from './AnimatedBackground.module.css';
-
+import { createNoise2D, type NoiseFunction2D } from 'simplex-noise';
 import appConfig from '@/config';
 import useColorScheme from '@/hooks/useColorScheme';
 import useLogger from '@/hooks/useLogger';
 import * as Vec from '@/utils/vector2';
+import styles from './AnimatedBackground.module.css';
 
 type PathDescriptor = {
   points: Vec.Vector2[];
@@ -42,7 +40,6 @@ const AnimatedBackground: FunctionComponent = () => {
   const [frameDeltaHistory, setFrameDeltaHistory] = useState<number[]>([]);
   const $canvasCtx = useMemo(
     () => $canvasRef.current?.getContext('2d'),
-    // eslint-disable-next-line react-hooks/exhaustive-deps
     [$canvasRef.current],
   );
 

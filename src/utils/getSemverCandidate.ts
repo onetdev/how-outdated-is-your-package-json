@@ -1,7 +1,7 @@
 import dayjs from 'dayjs';
 import { maxSatisfying } from 'semver';
 
-import { LookupVersionCandidate } from '@/types';
+import type { LookupVersionCandidate } from '@/types';
 
 const getSemverCandidate = (
   targetVersion: string,

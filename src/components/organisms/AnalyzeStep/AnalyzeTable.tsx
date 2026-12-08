@@ -1,13 +1,13 @@
-import { clsx } from 'clsx';
+import { cx } from 'classix';
 import { ExternalLink } from 'lucide-react';
-import { FunctionComponent, useMemo } from 'react';
+import { type FunctionComponent, useMemo } from 'react';
 import DataTable, {
-  ConditionalStyles,
-  TableColumn,
+  type ConditionalStyles,
+  type TableColumn,
 } from 'react-data-table-component';
 
 import styles from '@/components/organisms/AnalyzeStep/AnalyzeStep.module.css';
-import { AgeInSeconds, PackageStatData } from '@/types';
+import type { AgeInSeconds, PackageStatData } from '@/types';
 import dayjs from '@/utils/date';
 
 export type AnalyzeTableProps = {
@@ -35,7 +35,7 @@ const AnalyzeTable: FunctionComponent<AnalyzeTableProps> = ({
           pagination
           paginationPerPage={15}
           paginationRowsPerPageOptions={[10, 15, 30, 50, 100, 200]}
-          theme="dark"
+          colorMode="dark"
           defaultSortFieldId={'maxSatisfiedAge'}
           noDataComponent={emptyFallback}
         />
@@ -48,13 +48,13 @@ const AnalyzeTable: FunctionComponent<AnalyzeTableProps> = ({
           <span>Row colors</span>
           <ul className={styles.legendList}>
             <li>
-              <div className={clsx(styles.rowAlert, styles.legendColorBlock)}>
+              <div className={cx(styles.rowAlert, styles.legendColorBlock)}>
                 &nbsp;
               </div>{' '}
               Target max is 3+ years old
             </li>
             <li>
-              <div className={clsx(styles.rowWarning, styles.legendColorBlock)}>
+              <div className={cx(styles.rowWarning, styles.legendColorBlock)}>
                 &nbsp;
               </div>{' '}
               Target max is 1.5+ years old

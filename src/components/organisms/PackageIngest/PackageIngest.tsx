@@ -1,17 +1,14 @@
 import { WandIcon } from 'lucide-react';
 import {
-  ChangeEventHandler,
-  FunctionComponent,
-  MouseEventHandler,
+  type ChangeEventHandler,
+  type FunctionComponent,
+  type MouseEventHandler,
   useCallback,
   useEffect,
   useMemo,
   useRef,
   useState,
 } from 'react';
-
-import styles from './PackageIngest.module.css';
-
 import dummy from '@/assets/dummy-package.json';
 import Button from '@/components/atoms/Button';
 import LoadingIndacator from '@/components/atoms/LoadingIndicator';
@@ -20,9 +17,10 @@ import TextArea from '@/components/atoms/TextArea';
 import StepSection from '@/components/molecules/StepSection';
 import useLogger from '@/hooks/useLogger';
 import usePackageIngest, {
-  PackageIngestResult,
+  type PackageIngestResult,
 } from '@/hooks/usePackageIngest';
 import globalStyles from '@/styles/Global.module.css';
+import styles from './PackageIngest.module.css';
 
 export type PackageIngestProps = {
   className?: string;

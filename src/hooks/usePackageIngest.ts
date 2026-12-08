@@ -1,7 +1,7 @@
 import { useState } from 'react';
 
 import useLogger from '@/hooks/useLogger';
-import { DependencyEntry } from '@/types';
+import type { DependencyEntry } from '@/types';
 import sanitizeDependencyArray from '@/utils/sanitizeDependencyArray';
 
 export type PackageIngestResult =

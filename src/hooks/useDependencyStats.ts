@@ -1,6 +1,10 @@
 import { useEffect, useState } from 'react';
 
-import { PackageLookupResult, PackageStat, PackageStatData } from '@/types';
+import type {
+  PackageLookupResult,
+  PackageStat,
+  PackageStatData,
+} from '@/types';
 
 export type DependencyStatsProps = {
   source: PackageLookupResult[] | null;

@@ -1,7 +1,6 @@
 import { useCallback, useMemo } from 'react';
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-type LoggerRest = any[];
+type LoggerRest = unknown[];
 export type LoggerOptions = {
   scope?: string;
 };

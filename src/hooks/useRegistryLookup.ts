@@ -1,7 +1,7 @@
 import { useCallback, useState } from 'react';
 
 import useLogger from '@/hooks/useLogger';
-import { DependencyEntry, PackageLookupResult } from '@/types';
+import type { DependencyEntry, PackageLookupResult } from '@/types';
 import getSemverCandidate from '@/utils/getSemverCandidate';
 
 export type RegistryLookupState = {

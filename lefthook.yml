@@ -1,0 +1,22 @@
+pre-commit:
+  parallel: true
+  skip:
+    - merge
+    - rebase
+  commands:
+    biome:
+      glob: "*.{js,jsx,cjs,mjs,ts,tsx,mts,json,jsonc,css}"
+      run: pnpm exec biome check --write --no-errors-on-unmatched --files-ignore-unknown=true {staged_files}
+      stage_fixed: true
+
+commit-msg:
+  commands:
+    commitlint:
+      run: pnpm exec commitlint --edit {1}
+
+pre-push:
+  commands:
+    type-check:
+      run: pnpm run type-check
+    test:
+      run: pnpm run test

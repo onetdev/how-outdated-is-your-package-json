@@ -1,6 +1,6 @@
 import { coerce, valid } from 'semver';
 
-import { DependencyEntry } from '@/types';
+import type { DependencyEntry } from '@/types';
 
 const sanitizeDependencyArray = (
   items: Record<string, string>,

@@ -14,7 +14,8 @@ div.rowGood {
   gap: var(--space-s);
   margin: var(--space-s) 0 0 0;
 }
-.legendSection {}
+.legendSection {
+}
 .legendColorBlock {
   display: inline-block;
   width: 1rem;
@@ -29,10 +30,12 @@ div.rowGood {
   position: relative;
 }
 .emptyFallback {
+  display: inline-block;
   font-size: 1rem;
   opacity: 0.5;
   color: var(--color-text-secondary);
   padding: var(--space-xl) 0;
+  text-align: center;
 }
 .loadingFallback {
   position: absolute;
