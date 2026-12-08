@@ -5,7 +5,7 @@ pre-commit:
     - rebase
   commands:
     biome:
-      glob: "*.{js,jsx,ts,tsx,json,jsonc,css}"
+      glob: "*.{js,jsx,cjs,mjs,ts,tsx,mts,json,jsonc,css}"
       run: pnpm exec biome check --write --no-errors-on-unmatched --files-ignore-unknown=true {staged_files}
       stage_fixed: true
 
