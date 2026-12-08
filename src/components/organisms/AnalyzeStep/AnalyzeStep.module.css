@@ -14,7 +14,8 @@ div.rowGood {
   gap: var(--space-s);
   margin: var(--space-s) 0 0 0;
 }
-.legendSection {}
+.legendSection {
+}
 .legendColorBlock {
   display: inline-block;
   width: 1rem;

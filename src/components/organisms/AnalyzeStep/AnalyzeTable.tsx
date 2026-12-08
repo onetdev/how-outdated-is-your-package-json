@@ -1,13 +1,13 @@
 import { clsx } from 'clsx';
 import { ExternalLink } from 'lucide-react';
-import { FunctionComponent, useMemo } from 'react';
+import { type FunctionComponent, useMemo } from 'react';
 import DataTable, {
-  ConditionalStyles,
-  TableColumn,
+  type ConditionalStyles,
+  type TableColumn,
 } from 'react-data-table-component';
 
 import styles from '@/components/organisms/AnalyzeStep/AnalyzeStep.module.css';
-import { AgeInSeconds, PackageStatData } from '@/types';
+import type { AgeInSeconds, PackageStatData } from '@/types';
 import dayjs from '@/utils/date';
 
 export type AnalyzeTableProps = {

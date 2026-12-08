@@ -1,6 +1,10 @@
 import { Analytics } from '@vercel/analytics/react';
 import Image from 'next/image';
-import { ComponentProps, FunctionComponent, PropsWithChildren } from 'react';
+import type {
+  ComponentProps,
+  FunctionComponent,
+  PropsWithChildren,
+} from 'react';
 
 import styles from '@/components/templates/MainLayout.module.css';
 

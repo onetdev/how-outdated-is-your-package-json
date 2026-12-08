@@ -1,4 +1,4 @@
-import { DependencyList, useEffect } from 'react';
+import { type DependencyList, useEffect } from 'react';
 
 const useEffectDebounced = (
   callback: () => void,
@@ -9,7 +9,6 @@ const useEffectDebounced = (
     const timerId = setTimeout(() => callback(), delay);
 
     return () => clearTimeout(timerId);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, deps);
 };
 

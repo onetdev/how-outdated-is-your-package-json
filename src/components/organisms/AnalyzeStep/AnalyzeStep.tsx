@@ -1,16 +1,14 @@
-import { FunctionComponent, useEffect, useState } from 'react';
-
-import AnalyzeTable from './AnalyzeTable';
-
+import { type FunctionComponent, useEffect, useState } from 'react';
 import Text from '@/components/atoms/Text';
 import JsonDownloadButton from '@/components/molecules/JsonDownloadButton';
 import StepSection from '@/components/molecules/StepSection';
 import styles from '@/components/organisms/AnalyzeStep/AnalyzeStep.module.css';
 import useDependencyStats from '@/hooks/useDependencyStats';
 import useEffectDebounced from '@/hooks/useEffectDebounced';
-import { PackageIngestResult } from '@/hooks/usePackageIngest';
+import type { PackageIngestResult } from '@/hooks/usePackageIngest';
 import useRegistryLookup from '@/hooks/useRegistryLookup';
-import { PackageStatData } from '@/types';
+import type { PackageStatData } from '@/types';
+import AnalyzeTable from './AnalyzeTable';
 
 export type AnalyzeStepProps = {
   className?: string;

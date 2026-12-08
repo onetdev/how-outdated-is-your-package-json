@@ -4,7 +4,7 @@
   border: none;
   transition: ease-in-out all 150ms;
   align-items: center;
-    display: flex;
+  display: flex;
 }
 .button:disabled {
   filter: grayscale(1);
@@ -26,7 +26,7 @@
   color: #042d2b;
 }
 .button--small {
-  padding: 0.2rem .5rem;
+  padding: 0.2rem 0.5rem;
   font-size: 0.8rem;
   border-radius: 5px;
 }

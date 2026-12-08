@@ -1,5 +1,5 @@
 import { clsx } from 'clsx';
-import {
+import type {
   ComponentProps,
   FunctionComponent,
   PropsWithChildren,
