@@ -35,7 +35,7 @@ const AnalyzeTable: FunctionComponent<AnalyzeTableProps> = ({
           pagination
           paginationPerPage={15}
           paginationRowsPerPageOptions={[10, 15, 30, 50, 100, 200]}
-          theme="dark"
+          colorMode="dark"
           defaultSortFieldId={'maxSatisfiedAge'}
           noDataComponent={emptyFallback}
         />
