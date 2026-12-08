@@ -3,3 +3,4 @@ allowBuilds:
   sharp: true
 minimumReleaseAgeExclude:
   - vite@8.4.2
+  - lucide-react@1.89.0
