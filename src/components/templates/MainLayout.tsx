@@ -18,7 +18,7 @@ const MainLayout: FunctionComponent<MainLayoutProps> = ({
   const links = [
     { href: 'https://onet.dev', children: 'Konrad Koller' },
     {
-      href: 'https://buymeacoffee.com/onetdev',
+      href: 'https://onet.dev/donate',
       children: 'Sponsor my addiction',
     },
     {
